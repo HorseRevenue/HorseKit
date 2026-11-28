@@ -1,0 +1,36 @@
+name: CI
+# Every push and every release tag: the package has to build and its tests have to pass on a
+# machine that is not someone's laptop.
+on:
+  push:
+    branches: [main]
+    tags: ["[0-9]+.[0-9]+.[0-9]+"]
+  pull_request:
+  workflow_dispatch:
+
+jobs:
+  test:
+    runs-on: macos-15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Swift version
+        run: swift --version
+      - name: Build
+        run: swift build -v
+      - name: Test
+        run: swift test -v
+
+  platforms:
+    # `swift build` compiles for macOS, where everything behind `canImport(UIKit)` — the screen
+    # tracking with it — is skipped: 1.3.1 to 1.3.5 did not build for tvOS, and no release ever
+    # built for visionOS, with every run here green. So every platform Package.swift declares is
+    # built the way an app builds it.
+    runs-on: macos-15
+    strategy:
+      fail-fast: false
+      matrix:
+        platform: [iOS, "macOS,variant=Mac Catalyst", tvOS, watchOS, visionOS]
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build for ${{ matrix.platform }}
+        run: xcodebuild -scheme HorseKit-Package -destination "generic/platform=${{ matrix.platform }}" build
