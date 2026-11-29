@@ -10,19 +10,19 @@ The Android SDK is [HorseRevenue/horsekit-android](https://github.com/HorseReven
 
 ## Install
 
-In Xcode: **File → Add Package Dependencies…** → `https://github.com/HorseRevenue/HorseKit`
+In Xcode: **File → Add Package Dependencies…** → `https://github.com/HorseRevenue/horsekit-ios`
 → *Up to Next Major Version* from the current release.
 
 Or in a `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/HorseRevenue/HorseKit.git", from: "1.14.0"),
+    .package(url: "https://github.com/HorseRevenue/horsekit-ios.git", from: "1.14.0"),
 ],
 targets: [
     .target(name: "YourApp", dependencies: [
-        .product(name: "HorseKit", package: "HorseKit"),        // with attribution
-        // .product(name: "HorseKitCore", package: "HorseKit"), // without
+        .product(name: "HorseKit", package: "horsekit-ios"),        // with attribution
+        // .product(name: "HorseKitCore", package: "horsekit-ios"), // without
     ]),
 ]
 ```
