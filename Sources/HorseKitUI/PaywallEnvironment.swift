@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 // MARK: - What the app hands a paywall: its own views, and what to do when things happen
 //

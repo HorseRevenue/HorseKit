@@ -1,5 +1,5 @@
 import SwiftUI
-@_spi(HorseKitUI) import HorseKitCore
+@_spi(HorseKitUI) import HorseKit
 #if canImport(AVFoundation) && !os(watchOS)
 import AVFoundation
 #endif

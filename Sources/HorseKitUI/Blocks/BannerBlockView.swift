@@ -1,5 +1,5 @@
 import SwiftUI
-@_spi(HorseKitUI) import HorseKitCore
+@_spi(HorseKitUI) import HorseKit
 
 /// A strip or a pill ("🔥 70% off today"), with a countdown that starts the first time this install
 /// sees it and keeps running across launches — an offer that restarts on every visit isn't one.

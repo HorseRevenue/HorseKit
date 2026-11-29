@@ -1,6 +1,6 @@
 import XCTest
 import StoreKit
-@_spi(HorseKitUI) @testable import HorseKitCore
+@_spi(HorseKitUI) @testable import HorseKit
 @testable import HorseKitUI
 
 /// Win-back offers: what a paywall says to someone who can redeem one and to everyone else, which

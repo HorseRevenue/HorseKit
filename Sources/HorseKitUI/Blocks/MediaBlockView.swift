@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 /// An image or a looping video. Full-bleed and first, it also runs up under the status bar
 /// (`extraTop`), so the hero starts at the top of the glass.

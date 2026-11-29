@@ -1,5 +1,5 @@
 import SwiftUI
-@_spi(HorseKitUI) import HorseKitCore
+@_spi(HorseKitUI) import HorseKit
 #if canImport(UIKit)
 import UIKit
 typealias PlatformImage = UIImage

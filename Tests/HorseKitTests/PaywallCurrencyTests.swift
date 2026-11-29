@@ -1,6 +1,6 @@
 import Foundation
 import Testing
-@testable import HorseKitCore
+@testable import HorseKit
 
 /// Prices the SDK works out (per week, the "was" price, …) wear the App Store's spelling of the
 /// currency, so they stand beside the real price in the same currency.

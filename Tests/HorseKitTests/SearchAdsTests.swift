@@ -1,5 +1,5 @@
 import XCTest
-@testable import HorseKitCore
+@testable import HorseKit
 
 final class SearchAdsTests: XCTestCase {
     func testDecodesTheServersAnswer() throws {

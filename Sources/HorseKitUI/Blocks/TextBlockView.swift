@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 struct TextBlockView: View {
     let block: PaywallBlock.Text

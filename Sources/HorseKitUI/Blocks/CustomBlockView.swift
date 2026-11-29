@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 /// A view the app draws itself (`paywallComponent`). One nobody registered keeps its space empty,
 /// so the rest of the layout stays where the designer put it.

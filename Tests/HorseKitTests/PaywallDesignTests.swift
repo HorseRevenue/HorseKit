@@ -1,5 +1,5 @@
 import XCTest
-@_spi(HorseKitUI) @testable import HorseKitCore
+@_spi(HorseKitUI) @testable import HorseKit
 
 final class PaywallDesignTests: XCTestCase {
     /// The server's starter design as `GET /v1/paywalls/:id` sends it: defaults filled in, one table of strings.

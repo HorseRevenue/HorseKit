@@ -1,5 +1,5 @@
 import XCTest
-@testable import HorseKitCore
+@testable import HorseKit
 
 final class ModelsTests: XCTestCase {
     func testDecodeCustomerInfo() throws {

@@ -808,7 +808,7 @@ public final class Horse: ObservableObject {
 
     /// Sends this install's AdServices attribution token, unless the server already has Apple's
     /// answer for it. HorseKit's `collectAppleSearchAdsAttribution()` supplies the token, so
-    /// HorseKitCore never links AdServices. `token` runs off the main actor:
+    /// HorseKit never links AdServices. `token` runs off the main actor:
     /// `AAAttribution.attributionToken()` makes a network call of its own.
     @_spi(Attribution)
     public func sendAppleSearchAdsToken(_ token: @escaping @Sendable () throws -> String) async {

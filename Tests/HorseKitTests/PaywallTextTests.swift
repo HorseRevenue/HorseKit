@@ -1,5 +1,5 @@
 import XCTest
-@testable import HorseKitCore
+@testable import HorseKit
 
 final class PaywallTextTests: XCTestCase {
     private let en = Locale(identifier: "en_US")

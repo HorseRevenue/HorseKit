@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 /// The auto-renewal disclosure and the links App Review looks for: Restore, Terms, Privacy — plus
 /// Redeem code, Manage subscription, and a "Not now" that closes.

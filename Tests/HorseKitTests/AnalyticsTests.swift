@@ -1,5 +1,5 @@
 import XCTest
-@testable import HorseKitCore
+@testable import HorseKit
 
 /// The queue and the session machine, in the conditions that matter: a dead network, a server that
 /// refuses a batch, an app that was killed, and a user who comes back half an hour later.

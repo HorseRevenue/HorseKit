@@ -1,5 +1,5 @@
 import Foundation
-@_spi(Attribution) import HorseKitCore
+@_spi(Attribution) import HorseKit
 #if canImport(UIKit)
 import UIKit
 #endif

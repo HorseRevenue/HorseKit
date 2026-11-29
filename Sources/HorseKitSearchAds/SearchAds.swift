@@ -1,12 +1,12 @@
 // Apple Search Ads attribution on its own, for apps that attribute installs but do not track.
 //
 // This target links AdServices and nothing else: no AdSupport, no AppTrackingTransparency. An app
-// on `HorseKitCore` adds this product to attribute Search Ads installs while its binary still
+// on `HorseKit` adds this product to attribute Search Ads installs while its binary still
 // carries neither the IDFA nor the tracking prompt — which is what a kids app, or any app whose
 // privacy manifest declares no tracking, needs. `HorseKit` includes it, so apps that run ads and
 // already link the full product see no change.
 import Foundation
-@_spi(Attribution) import HorseKitCore
+@_spi(Attribution) import HorseKit
 #if canImport(AdServices)
 import AdServices
 #endif

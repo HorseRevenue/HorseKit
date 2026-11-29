@@ -1,6 +1,6 @@
 import XCTest
 import StoreKit
-@testable import HorseKitCore
+@testable import HorseKit
 
 final class PaywallRulesTests: XCTestCase {
     private func calendar(_ tz: String) -> Calendar {

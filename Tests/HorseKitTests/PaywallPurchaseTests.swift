@@ -1,6 +1,6 @@
 import XCTest
 import SwiftUI
-@_spi(HorseKitUI) @testable import HorseKitCore
+@_spi(HorseKitUI) @testable import HorseKit
 @testable import HorseKitUI
 
 /// What the app hears when someone buys on a paywall, and how it picks the paywall's offering.

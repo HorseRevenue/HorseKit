@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 /// "Enable free trial": on selects the plan with the trial, off the one without, and it follows
 /// the plan picker when the user picks there instead.

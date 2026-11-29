@@ -1,6 +1,6 @@
 import XCTest
 import SwiftUI
-@_spi(HorseKitUI) @testable import HorseKitCore
+@_spi(HorseKitUI) @testable import HorseKit
 @testable import HorseKitUI
 
 /// 1.6: plan texts per offer, and the look options a design can now set.

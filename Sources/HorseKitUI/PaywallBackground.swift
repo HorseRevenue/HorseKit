@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 /// Behind everything, edge to edge: a colour, a gradient, a picture or a looping video (with an
 /// overlay that keeps text readable), or the app's own view.

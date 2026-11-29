@@ -1,6 +1,6 @@
 import SwiftUI
 import StoreKit
-import HorseKitCore
+import HorseKit
 
 /// One paywall drawn from its design: the background behind everything, the content scrolling
 /// above a footer pinned to the bottom, the close button on top — the same layout the dashboard's

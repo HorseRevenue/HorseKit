@@ -1,6 +1,6 @@
 import SwiftUI
 import StoreKit
-@_spi(HorseKitUI) import HorseKitCore
+@_spi(HorseKitUI) import HorseKit
 
 /// The paywall designed for an offering in the Horse Revenue dashboard, drawn natively.
 ///

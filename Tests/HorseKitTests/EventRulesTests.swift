@@ -1,5 +1,5 @@
 import XCTest
-@testable import HorseKitCore
+@testable import HorseKit
 
 /// The rules a batch has to follow for the server to keep it (server design §7.10), and the ones
 /// that only matter in bad conditions: a full queue, a dead network, a week offline.

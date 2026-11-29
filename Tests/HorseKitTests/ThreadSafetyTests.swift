@@ -1,5 +1,5 @@
 import XCTest
-@testable import HorseKitCore
+@testable import HorseKit
 
 /// `isEntitled`, `latestCustomerInfo`, `appUserID` and `remoteConfig` are read from any thread
 /// (analytics reads two of them off the main actor at launch) while the main actor replaces them.

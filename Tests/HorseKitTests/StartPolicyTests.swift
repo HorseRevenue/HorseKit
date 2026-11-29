@@ -1,6 +1,6 @@
 import XCTest
 import Network
-@testable import HorseKitCore
+@testable import HorseKit
 
 /// `startPolicy` decides whether the SDK reaches the network on its own. An app that has
 /// told App Review it makes no requests outside one screen needs that promise kept, so the

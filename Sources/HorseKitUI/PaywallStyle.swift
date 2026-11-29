@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 // MARK: - Colours, gradients and type, from a design's theme
 

@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 extension View {
     /// Presents the paywall for `placement` (the current offering's without one) while

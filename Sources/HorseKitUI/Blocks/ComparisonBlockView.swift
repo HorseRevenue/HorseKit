@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 /// Free against Pro, row by row, with one column lit in the accent colour.
 struct ComparisonBlockView: View {

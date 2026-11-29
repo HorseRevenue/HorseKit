@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 /// The plan picker: stacked rows, compact rows, side-by-side cards, or one plan on its own.
 struct PlansBlockView: View {

@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 /// The rating and what people said: cards in a row to swipe through, or stacked.
 struct ReviewsBlockView: View {

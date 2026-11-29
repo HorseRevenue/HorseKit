@@ -17,31 +17,34 @@ Or in a `Package.swift`:
 
 ```swift
 dependencies: [
-    .package(url: "https://github.com/HorseRevenue/horsekit-ios.git", from: "1.14.0"),
+    .package(url: "https://github.com/HorseRevenue/horsekit-ios.git", from: "2.0.0"),
 ],
 targets: [
     .target(name: "YourApp", dependencies: [
-        .product(name: "HorseKit", package: "horsekit-ios"),        // with attribution
-        // .product(name: "HorseKitCore", package: "horsekit-ios"), // without
+        .product(name: "HorseKit", package: "horsekit-ios"),               // always
+        .product(name: "HorseKitUI", package: "horsekit-ios"),             // paywalls designed in the dashboard
+        // .product(name: "HorseKitSearchAds", package: "horsekit-ios"),   // Apple Search Ads, no tracking prompt
+        // .product(name: "HorseKitAttribution", package: "horsekit-ios"), // apps that run ads
     ]),
 ]
 ```
 
-Two products, so an app only links what it uses:
+Four products, so an app only links what it uses:
 
 | Product | Contains | Links |
 | --- | --- | --- |
-| `HorseKitCore` | purchases, entitlements, offerings, remote config, codes | StoreKit only |
+| `HorseKit` | purchases, entitlements, offerings, remote config, experiments, access codes, analytics | StoreKit only |
 | `HorseKitUI` | the paywalls designed in the dashboard, drawn natively (`PaywallView`) | SwiftUI, AVFoundation |
-| `HorseKit` | everything above **plus** attribution (IDFA, ATT status, ad-network ids, Apple Search Ads) | also AdSupport, AppTrackingTransparency, AdServices |
+| `HorseKitSearchAds` | Apple Search Ads attribution | AdServices (no tracking prompt) |
+| `HorseKitAttribution` | for apps that run ads: IDFA, ATT status, ad-network ids, plus `HorseKitSearchAds` | AdSupport, AppTrackingTransparency, AdServices |
 
-An app that does not run ads should take `HorseKitCore` (and `HorseKitUI` for designed
-paywalls): App Store review asks about AppTrackingTransparency the moment the binary links it.
+Most apps take `HorseKit` and `HorseKitUI`. Add `HorseKitAttribution` only if the app runs ads:
+App Store review asks about App Tracking Transparency the moment the binary links it.
 
 ## Use
 
 ```swift
-import HorseKit   // or HorseKitCore
+import HorseKit
 
 // At launch:
 Horse.configure(apiKey: "pk_…",                     // the app's public key, safe in the binary
@@ -95,7 +98,8 @@ language. The app draws it natively in SwiftUI. Publishing a change reaches inst
 their next launch, without a release.
 
 ```swift
-import HorseKit   // or HorseKitCore + HorseKitUI
+import HorseKit
+import HorseKitUI
 
 .fullScreenCover(isPresented: $showPaywall) {
     PaywallView(placement: "onboarding") {          // the offering the placement names
@@ -243,7 +247,7 @@ Horse.configure(with: .init(apiKey: "pk_…", baseURL: url, screenTracking: .aut
 Needs a Horse server with the events route; an older one answers 404 and the SDK drops the batch
 with a line in the log.
 
-### Attribution (`HorseKit` only)
+### Attribution (`HorseKitAttribution`, Search Ads alone in `HorseKitSearchAds`)
 
 ```swift
 // Every launch — sends once per install, needs no tracking prompt:

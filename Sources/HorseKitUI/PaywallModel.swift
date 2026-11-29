@@ -1,6 +1,6 @@
 import SwiftUI
 import StoreKit
-@_spi(HorseKitUI) import HorseKitCore
+@_spi(HorseKitUI) import HorseKit
 #if canImport(UIKit)
 import UIKit
 #endif

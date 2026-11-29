@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 /// What Pro gives: a list, a compact checklist, a grid of tiles, or a trial's timeline.
 struct FeaturesBlockView: View {

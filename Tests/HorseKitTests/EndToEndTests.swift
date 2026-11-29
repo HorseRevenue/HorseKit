@@ -1,5 +1,5 @@
 import XCTest
-@testable import HorseKitCore
+@testable import HorseKit
 
 /// The one thing unit tests cannot prove: that a batch this SDK builds is a batch the Horse server
 /// accepts. Skipped unless a server is pointed at:

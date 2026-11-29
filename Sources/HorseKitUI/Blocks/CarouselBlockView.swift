@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 /// Pictures: one at a time with dots (advancing on its own, swipeable), or a strip that drifts by.
 /// Reduce Motion stops both: the pages wait for a swipe, the strip becomes one to scroll.

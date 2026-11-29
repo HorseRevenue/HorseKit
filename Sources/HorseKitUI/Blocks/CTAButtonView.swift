@@ -1,5 +1,5 @@
 import SwiftUI
-import HorseKitCore
+import HorseKit
 
 /// The purchase button: its words follow the selected plan ("Start free trial" / "Continue"), it
 /// spins while StoreKit works, and it may pulse, shine or bounce — unless Reduce Motion is on.
